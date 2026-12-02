@@ -29,7 +29,9 @@ public interface FormValidationService {
    *
    * @param formId      form identifier.
    * @param formDataValidationDto form data info for validation.
+   * @param rootProcessInstanceId application ID for document validation, or null for a start form.
    * @return {@link FormValidationResponseDto} entity.
    */
-  FormValidationResponseDto validateForm(String formId, FormDataValidationDto formDataValidationDto);
+  FormValidationResponseDto validateForm(String formId, FormDataValidationDto formDataValidationDto,
+      String rootProcessInstanceId);
 }

@@ -16,6 +16,7 @@
 
 package com.epam.digital.data.platform.starter.validation.config;
 
+import com.epam.digital.data.platform.dgtldcmnt.client.DigitalDocumentServiceV1AlphaRestClient;
 import com.epam.digital.data.platform.integration.formprovider.client.FormValidationClient;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.cloud.openfeign.EnableFeignClients;
@@ -23,8 +24,8 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
-@ConditionalOnProperty(value = "form-submission-validation.url")
+@ConditionalOnProperty({"form-submission-validation.url", "digital-document-service.url"})
 @ComponentScan(basePackages = "com.epam.digital.data.platform.starter.validation")
-@EnableFeignClients(clients = FormValidationClient.class)
+@EnableFeignClients(clients = {FormValidationClient.class, DigitalDocumentServiceV1AlphaRestClient.class})
 public class ValidationAutoConfiguration {
 }
