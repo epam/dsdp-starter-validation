@@ -6,7 +6,7 @@ This is a Spring Boot auto-configuration starter library (not a runnable applica
 
 ## Requirements
 
-- Java 21
+- Java 25
 - Spring Boot 4.1.x
 - Maven
 
@@ -64,7 +64,7 @@ src/it/
 
 ## Spring Boot version
 
-Spring Boot 4.1.x (Spring Framework 7, Java 21). The `spring-boot.version` property is **not** defined locally — it is inherited from `spring-boot-starter-parent`.
+Spring Boot 4.1.x (Spring Framework 7, Java 25). The `spring-boot.version` property is **not** defined locally — it is inherited from `spring-boot-starter-parent`.
 
 ## Configuration properties
 
